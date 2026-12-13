@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ميني سبيرات</string>
+    <string name="nav_pos">البيع بالباركود</string>
+    <string name="nav_inventory">المخزون</string>
+    <string name="currency_dzd">د.ج</string>
+</resources>
